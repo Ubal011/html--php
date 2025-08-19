@@ -6,7 +6,7 @@
   <div class="bb-footer-container">
     <!-- Logo & About -->
     <div class="bb-footer-col">
-      <a href="home.php" class="bb-footer-logo">
+      <a href="index.php" class="bb-footer-logo">
         <img src="images/Logo.png" alt="Ballot Buzz Logo">
       </a>
       <p>
@@ -26,7 +26,7 @@
     <div class="bb-footer-col">
       <h4>Quick Links</h4>
       <ul>
-        <li><a href="home.php">Home</a></li>
+        <li><a href="index.php">Home</a></li>
         <li><a href="guides.php">Guides</a></li>
         <li><a href="candidates.php">Candidates</a></li>
         <li><a href="report.php">Report Issue</a></li>
