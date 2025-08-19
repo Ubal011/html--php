@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"> 
 <head> 
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="style.css">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Ballot Buzz - Candidates</title>
@@ -131,18 +131,7 @@
   </style>
 </head>
 <body>
-  <header>
-    <div>
-      <img src="images/Logo.png" alt="Logo" style="max-height: 80px;">
-    </div>
-    <nav>
-      <a href="home.php">Home</a>
-      <a href="report.php">Report Issue</a>
-      <a href="guides.php">Guides</a>
-      <a href="candidates.php" class="active">Candidates</a>
-      <a href="login.php">Log Out</a>
-    </nav>
-  </header>
+  <?php $activePage = 'candidates'; include 'header.php'; ?>
 
   <main>
     <h1>Candidates</h1>

@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head> <link rel="stylesheet" href="styles.css" />
+<head> <link rel="stylesheet" href="style.css" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ballot BUZZ - Home</title>
@@ -228,19 +228,7 @@
 
 
 
-  <header>
-    <div>
-      <img src="images/Logo.png" alt="Logo" style="max-height: 80px;">
-    </div>
-   <nav>
-  <a href="index.php" class="active">Home</a>
-  <a href="report.php">Report Issue</a>
-  <a href="guides.php">Guides</a>
-  <a href="candidates.php">Candidates</a>
-  <a href="login.php">Log Out</a>
-</nav>
-
-  </header>
+  <?php $activePage = 'home'; include 'header.php'; ?>
 
 
 
